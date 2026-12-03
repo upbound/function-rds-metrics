@@ -15,7 +15,7 @@ require (
 	github.com/crossplane/function-sdk-go v0.6.2
 	github.com/google/go-cmp v0.7.0
 	google.golang.org/protobuf v1.36.11
-	gopkg.in/ini.v1 v1.67.1
+	gopkg.in/ini.v1 v1.68.0
 	k8s.io/apimachinery v0.35.1
 	sigs.k8s.io/controller-tools v0.20.1
 )
