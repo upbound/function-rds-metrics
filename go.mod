@@ -7,10 +7,10 @@ toolchain go1.26.12
 require (
 	github.com/alecthomas/kong v1.17.0
 	github.com/aws/aws-sdk-go-v2 v1.49.1
-	github.com/aws/aws-sdk-go-v2/config v1.33.29
-	github.com/aws/aws-sdk-go-v2/credentials v1.21.10
-	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.78.0
-	github.com/aws/aws-sdk-go-v2/service/sts v1.56.0
+	github.com/aws/aws-sdk-go-v2/config v1.33.30
+	github.com/aws/aws-sdk-go-v2/credentials v1.21.11
+	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.78.1
+	github.com/aws/aws-sdk-go-v2/service/sts v1.56.1
 	github.com/aws/smithy-go v1.29.0
 	github.com/crossplane/function-sdk-go v0.7.1
 	github.com/google/go-cmp v0.7.0
